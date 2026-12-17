@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats (sample data): 691 commits, 23 PRs, 9 issues, 4 stars, 14 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size (sample data): Python 81%, TypeScript 10%, PowerShell 5%, Shell 2%, Dockerfile 1%, Other 1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 103 commits, 0 PRs, 0 issues, 1 stars, 15 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: JavaScript 80%, Python 13%, CSS 3%, TypeScript 2%, HTML 1%, Other 1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions (sample data): 864 in the last year. Current streak 20 days (Nov 28, 2026 – Dec 17, 2026). Longest streak 32 days (Oct 26, 2026 – Nov 26, 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: 119 in the last year. Current streak 1 days (Dec 17, 2026 – Dec 17, 2026). Longest streak 9 days (Nov 18, 2026 – Nov 26, 2026)."></picture>
 </p>
 
 <p align="center">
