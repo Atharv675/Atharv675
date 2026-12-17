@@ -1,0 +1,178 @@
+{
+  "username": "Atharv675",
+  "name": "ATHARV PURANIK",
+  "role": "",
+  "location": "India",
+  "photo": null,
+  "about": [
+    {
+      "message": "building: threat-intel SOC with ATT&CK-mapped detections",
+      "date": "today"
+    },
+    {
+      "message": "shipped: API key vault with envelope encryption",
+      "date": "last month"
+    },
+    {
+      "message": "init: started building security tools",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "PowerShell",
+      "fallback": "terminal"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Vault",
+      "icon": "vault"
+    },
+    {
+      "name": "Splunk",
+      "icon": "splunk"
+    },
+    {
+      "name": "Sysmon",
+      "fallback": "eye"
+    },
+    {
+      "name": "ATT&CK",
+      "fallback": "target"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "scikitlearn"
+    },
+    {
+      "name": "Pydantic",
+      "icon": "pydantic"
+    },
+    {
+      "name": "Pytest",
+      "icon": "pytest"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Prometheus",
+      "icon": "prometheus"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Threat-Intelligence-SOC",
+      "repo": "Threat-Intelligence-SOC-",
+      "link": "https://github.com/Atharv675/Threat-Intelligence-SOC-",
+      "description": "Collects IOCs from OTX, Abuse.ch and OpenPhish, maps them to MITRE ATT&CK and detects brute force, scanning and DGA domains in logs.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "MongoDB",
+        "ML"
+      ]
+    },
+    {
+      "name": "Mini-EDR",
+      "repo": "MINI---EDR-",
+      "link": "https://github.com/Atharv675/MINI---EDR-",
+      "description": "Windows endpoint detection on Sysmon and Splunk: rebuilds attack chains, scores risk and shows detection gaps.",
+      "language": "Python",
+      "tags": [
+        "Splunk",
+        "Sysmon",
+        "ATT&CK"
+      ]
+    },
+    {
+      "name": "Secure-API-Encryption-Vault",
+      "repo": "Secure-API-Encryption-Vault",
+      "link": "https://github.com/Atharv675/Secure-API-Encryption-Vault",
+      "description": "API key gateway that keeps LLM keys out of clients and plaintext, using envelope encryption backed by HashiCorp Vault.",
+      "language": "Python",
+      "tags": [
+        "Vault",
+        "AES-GCM",
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "ShipSafe",
+      "repo": "ShipSafe",
+      "link": "https://github.com/Atharv675/ShipSafe",
+      "description": "Safe releases for malware-detection models: shadow tests each retrain, gates it at 0.1% FPR, rolls out ring by ring and rolls back automatically.",
+      "language": "Python",
+      "tags": [
+        "MLOps",
+        "Redpanda",
+        "PostgreSQL"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Atharv675",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/atharv-puranik-7a1403334/",
+      "fallback": "linkedin",
+      "handle": "Atharv Puranik"
+    }
+  ],
+  "theme": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "levels": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "levels": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}
