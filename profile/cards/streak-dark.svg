@@ -5,9 +5,8 @@
 <rect x="0.5" y="0.5" width="1279" height="329" rx="16" fill="#140A0B" stroke="#2E1A1C"/>
 <text x="40" y="50" font-size="20" fill="#FF5A5E" font-weight="700" class="fade d0">$</text>
 <text x="64" y="50" font-size="20" fill="#A98F8B" class="fade d3">git streak</text>
-<rect x="86" y="104" width="12" height="12" rx="2.5" fill="#24100F" class="pop d0"/>
-<text x="86" y="92" font-size="13" fill="#A98F8B" class="fade d0">Dec</text>
 <rect x="86" y="119" width="12" height="12" rx="2.5" fill="#24100F" class="pop d1"/>
+<text x="86" y="92" font-size="13" fill="#A98F8B" class="fade d0">Dec</text>
 <rect x="86" y="134" width="12" height="12" rx="2.5" fill="#24100F" class="pop d2"/>
 <rect x="86" y="149" width="12" height="12" rx="2.5" fill="#24100F" class="pop d3"/>
 <rect x="86" y="164" width="12" height="12" rx="2.5" fill="#24100F" class="pop d4"/>
@@ -382,6 +381,7 @@
 <rect x="851" y="179" width="12" height="12" rx="2.5" fill="#24100F" class="pop d82"/>
 <rect x="851" y="194" width="12" height="12" rx="2.5" fill="#24100F" class="pop d83"/>
 <rect x="866" y="104" width="12" height="12" rx="2.5" fill="#24100F" class="pop d78"/>
+<rect x="866" y="119" width="12" height="12" rx="2.5" fill="#24100F" class="pop d79"/>
 <text x="76" y="129" font-size="12" fill="#A98F8B" text-anchor="end" class="fade d5">Mon</text>
 <text x="76" y="159" font-size="12" fill="#A98F8B" text-anchor="end" class="fade d5">Wed</text>
 <text x="76" y="189" font-size="12" fill="#A98F8B" text-anchor="end" class="fade d5">Fri</text>
@@ -429,7 +429,7 @@
 <rect x="906" y="304" width="4" height="4" rx="1" fill="#2E1A1C" class="pop d66"/>
 <text x="934" y="100" font-size="34" fill="#FBF3EC" font-weight="700" class="fade d40">120</text>
 <text x="934" y="123" font-size="16" fill="#FBF3EC" class="fade d45">contributions in the last year</text>
-<text x="934" y="143" font-size="14" fill="#A98F8B" class="fade d48">Dec 21, 2025 – Dec 20, 2026</text>
+<text x="934" y="143" font-size="14" fill="#A98F8B" class="fade d48">Dec 22, 2025 – Dec 21, 2026</text>
 <text x="934" y="186" font-size="34" fill="#FF5A5E" font-weight="700" class="fade d55">0 days</text>
 <text x="934" y="209" font-size="16" fill="#FBF3EC" class="fade d60">current streak</text>
 <text x="934" y="229" font-size="14" fill="#A98F8B" class="fade d63">no contributions in the last day</text>
